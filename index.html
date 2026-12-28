@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b101a">
+  <title>KwizeraTech Rewards</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="brand-mark">K</div>
+      <p class="eyebrow">KWIZERATECH PRESENTS</p>
+      <h1>Rewards & Free Deals</h1>
+      <p class="intro">Complete the steps below, then continue to the AI Free Forever offer. Check the provider's own terms and eligibility before signing up.</p>
+    </header>
+    <section class="panel">
+      <div class="progress-head"><h2>Complete 3 tasks to enter</h2><span id="count">0/3</span></div>
+      <div class="track"><div id="bar"></div></div>
+
+      <article class="task" id="follow-task">
+        <div class="task-icon x-icon">𝕏</div><div class="task-body"><h3>Follow on X</h3><p>Follow @KwizeraTech.</p></div>
+        <a class="action light" href="https://x.com/KwizeraTech" target="_blank" rel="noopener">Follow</a>
+        <button class="confirm" data-task="follow">I followed</button>
+      </article>
+
+      <article class="task repost-task" id="repost-task">
+        <div class="task-icon repost-icon">↻</div><div class="task-body"><h3>Repost the promotional post</h3><p>Repost our campaign post on X, then copy the link to your own repost and submit it below.</p></div>
+        <a class="action green" id="campaign-link" href="https://x.com/KwizeraTech" target="_blank" rel="noopener">Open campaign post</a>
+        <form id="repost-form">
+          <label for="repost-url">Your repost URL</label>
+          <div class="submit-row"><input id="repost-url" type="url" placeholder="https://x.com/yourname/status/..." required><button type="submit">Submit</button></div>
+          <small id="repost-message" aria-live="polite">A valid public X post link is required. Submission is for review; it is not automatic proof of a repost.</small>
+        </form>
+      </article>
+
+      <article class="task" id="telegram-task">
+        <div class="task-icon tg-icon">➤</div><div class="task-body"><h3>Join Telegram</h3><p>Join TheTechguyUpdates.</p></div>
+        <a class="action blue" href="https://t.me/TheTechguyUpdates" target="_blank" rel="noopener">Join</a>
+        <button class="confirm" data-task="telegram">I joined</button>
+      </article>
+      <button id="unlock" class="unlock" disabled>Complete all tasks to continue</button>
+      <p class="fineprint">The follow and join buttons open the relevant platforms. Self-confirmation is not verified membership. Do not enter passwords, verification codes or payment-card details here.</p>
+    </section>
+    <footer>© <span id="year"></span> KwizeraTech · Promotions and eligibility vary by offer.</footer>
+  </main>
+  <script src="config.js"></script><script src="app.js"></script>
+</body></html>
