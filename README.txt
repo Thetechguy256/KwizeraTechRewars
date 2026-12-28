@@ -24,3 +24,6 @@ DEPLOY TO VERCEL
 4. Vercel will provide a .vercel.app address.
 
 This starter does not collect passwords, one-time codes, or payment-card details.
+
+
+Repost task update: the repost URL field has been removed. Visitors open the campaign post and tap 'I reposted' to self-confirm. This does not independently verify an X repost.
