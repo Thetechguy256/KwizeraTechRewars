@@ -1,29 +1,29 @@
-KWIZERATECH REWARDS — STARTER WEBSITE
+KWIZERATECH REWARDS — MATCHING DESIGN UPDATE
 
-Files:
-- index.html: page structure
-- style.css: mobile-first styling
-- app.js: demo interactions and X URL format check
-- config.js: campaign X post URL
+This version restyles the KwizeraTech Rewards page to match the reference screenshots:
+- Warm off-white page background
+- Heavy charcoal outlines and rounded offer cards
+- Bright coloured offer panels and large bold headings
+- Rounded dark call-to-action buttons
+- Mobile-friendly stacked layout
 
-IMPORTANT BEFORE PUBLISHING
-1. Open config.js and replace campaignPostUrl with the exact X promotional post you want users to repost.
-2. The current page is a front-end demo. "I followed" and "I joined" are self-confirmations only.
-3. The repost URL is format-checked in the browser but is NOT verified against X.
-4. Do not put a Telegram bot token, X API secret, database password, or other secret in these files.
-5. For real verification, add a server-side API:
-   - Telegram: use your bot token on the server to check channel membership (bot must be an administrator in the channel).
-   - X: use an authorized X API integration where available, or use manual review. Do not promise automatic repost verification without confirming the API access and permissions.
-   - Save submissions securely, rate-limit requests, and add privacy/terms pages.
-6. The demo unlock button opens https://aifreeforever.com/ after the three front-end tasks are marked complete. This does not verify the third-party offer or guarantee eligibility. Check the provider's terms before promoting it.
+Included offers:
+1. AI Free Forever — https://aifreeforever.com/
+2. 8 Subscriptions — https://free-subscriptions-0-to-start.vercel.app/
 
-DEPLOY TO VERCEL
-1. Create a GitHub repository and upload these four files to its root.
-2. In Vercel, choose Add New > Project and import that GitHub repository.
-3. For this static site, leave framework preset as Other and build/output settings blank; deploy.
-4. Vercel will provide a .vercel.app address.
+The page keeps the three steps:
+1. Follow @KwizeraTech on X
+2. Repost the campaign post
+3. Join TheTechguyUpdates on Telegram
 
-This starter does not collect passwords, one-time codes, or payment-card details.
+IMPORTANT
+- The three steps are self-confirmed by visitors. They are NOT independently verified.
+- The offer links lead to third-party websites. Check eligibility, availability, renewal prices and terms on those websites.
+- This page does not collect passwords, one-time codes or payment-card details.
 
-
-Repost task update: the repost URL field has been removed. Visitors open the campaign post and tap 'I reposted' to self-confirm. This does not independently verify an X repost.
+DEPLOY UPDATE
+1. Download and extract this ZIP.
+2. Open your GitHub repository for KwizeraTech Rewards.
+3. Replace the existing index.html, style.css, config.js, app.js and README.txt with these files.
+4. Commit the changes.
+5. Wait for Vercel to finish deploying, then refresh your website.

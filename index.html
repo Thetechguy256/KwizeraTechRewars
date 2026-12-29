@@ -1,43 +1,79 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#0b101a">
-  <title>KwizeraTech Rewards</title><link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f2eae8">
+  <title>KwizeraTech Rewards</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main class="wrap">
-    <header class="hero">
-      <div class="brand-mark">K</div>
-      <p class="eyebrow">KWIZERATECH PRESENTS</p>
-      <h1>Rewards & Free Deals</h1>
-      <p class="intro">Complete the steps below, then continue to the AI Free Forever offer. Check the provider's own terms and eligibility before signing up.</p>
+    <header class="top">
+      <div class="brand">
+        <div class="brand-icon">K</div>
+        <span>@KwizeraTech</span>
+      </div>
+      <a class="follow" href="https://x.com/KwizeraTech" target="_blank" rel="noopener">Follow</a>
     </header>
-    <section class="panel">
-      <div class="progress-head"><h2>Complete 3 tasks to enter</h2><span id="count">0/3</span></div>
+
+    <section class="intro">
+      <h1>2 rewards.<br><span>$0 to start.</span></h1>
+      <p>Complete the 3 steps to unlock the offers below.</p>
+      <a class="see-all" href="#offers">See both offers</a>
+    </section>
+
+    <section class="tasks" aria-labelledby="tasks-title">
+      <div class="section-heading">
+        <h2 id="tasks-title">Complete 3 steps</h2>
+        <span id="count">0/3</span>
+      </div>
       <div class="track"><div id="bar"></div></div>
 
       <article class="task" id="follow-task">
-        <div class="task-icon x-icon">𝕏</div><div class="task-body"><h3>Follow on X</h3><p>Follow @KwizeraTech.</p></div>
-        <a class="action light" href="https://x.com/KwizeraTech" target="_blank" rel="noopener">Follow</a>
+        <div class="task-copy"><h3>Follow KwizeraTech</h3><p>Follow our X account to stay updated.</p></div>
+        <a class="task-link" href="https://x.com/KwizeraTech" target="_blank" rel="noopener">Follow <span>↗</span></a>
         <button class="confirm" data-task="follow">I followed</button>
       </article>
 
-      <article class="task repost-task" id="repost-task">
-        <div class="task-icon repost-icon">↻</div><div class="task-body"><h3>Repost the promotional post</h3><p>Open our campaign post on X, tap the repost icon, and choose Repost. Then return here and confirm.</p></div>
-        <a class="action green" id="campaign-link" href="https://x.com/KwizeraTech" target="_blank" rel="noopener">Open campaign post</a>
+      <article class="task" id="repost-task">
+        <div class="task-copy"><h3>Repost our post</h3><p>Open the campaign post, repost it, then come back and confirm.</p></div>
+        <a class="task-link" id="campaign-link" href="https://x.com/kwizeratech/status/2137637599200334050" target="_blank" rel="noopener">Open post <span>↗</span></a>
         <button class="confirm" data-task="repost">I reposted</button>
       </article>
 
       <article class="task" id="telegram-task">
-        <div class="task-icon tg-icon">➤</div><div class="task-body"><h3>Join Telegram</h3><p>Join TheTechguyUpdates.</p></div>
-        <a class="action blue" href="https://t.me/TheTechguyUpdates" target="_blank" rel="noopener">Join</a>
+        <div class="task-copy"><h3>Join our Telegram</h3><p>Join TheTechguyUpdates for updates.</p></div>
+        <a class="task-link" href="https://t.me/TheTechguyUpdates" target="_blank" rel="noopener">Join <span>↗</span></a>
         <button class="confirm" data-task="telegram">I joined</button>
       </article>
-      <button id="unlock" class="unlock" disabled>Complete all tasks to continue</button>
-      <p class="fineprint">The follow and join buttons open the relevant platforms. Self-confirmation is not verified membership. Do not enter passwords, verification codes or payment-card details here.</p>
     </section>
-    <footer>© <span id="year"></span> KwizeraTech · Promotions and eligibility vary by offer.</footer>
+
+    <section class="offers" id="offers">
+      <h2>Choose your reward</h2>
+      <article class="offer-card purple">
+        <div class="offer-art" aria-hidden="true">✦</div>
+        <h3>AI Free<br>Forever</h3>
+        <p>Explore the AI offer and its available options.</p>
+        <div class="pill">AI offer</div>
+        <a class="offer-button locked" id="offer-one" href="https://aifreeforever.com/" target="_blank" rel="noopener" aria-disabled="true">Complete steps to unlock <span>→</span></a>
+      </article>
+
+      <article class="offer-card yellow">
+        <div class="offer-art" aria-hidden="true">▣</div>
+        <h3>8 Subscriptions.<br>$0 to start.</h3>
+        <p>Explore TradingView, Spotify Premium, Apple Music and more.</p>
+        <div class="pill">Eligibility and regions vary</div>
+        <a class="offer-button locked" id="offer-two" href="https://free-subscriptions-0-to-start.vercel.app/" target="_blank" rel="noopener" aria-disabled="true">Complete steps to unlock <span>→</span></a>
+      </article>
+    </section>
+
+    <footer>
+      <p>Independent promotion by KwizeraTech. We are not affiliated with or endorsed by the companies listed. Offers are provided by third parties; eligibility, availability and renewal prices vary. Check each official offer page before signing up.</p>
+      <p class="small">Follow, repost and Telegram steps use self-confirmation and are not independently verified.</p>
+    </footer>
   </main>
-  <script src="config.js"></script><script src="app.js"></script>
-</body></html>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
